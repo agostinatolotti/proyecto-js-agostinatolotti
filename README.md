@@ -12,17 +12,21 @@ Está publicado en GitHub Pages. También se puede abrir el archivo "index.html"
 
 ## Cómo funciona
 
-1. El usuario elige piezas de la Colección Permanente escribiendo su número en el menú y apretando "Aceptar". Puede agregar la misma pieza varias veces.
-2. Escribe "continuar" para terminar la compra.
-3. Ve el resumen con la cantidad de piezas, el envío y el total. Superando $1.000.000 el envío es gratis.
+1. El usuario elige piezas, en plata u oro, escribiendo su número en el menú y apretando "Aceptar". Puede agregar la misma pieza varias veces mientras haya stock.
+2. Escribe "carrito" para ver lo que lleva, "deshacer" para sacar la última pieza o "eliminar" para elegir cuál sacar.
+3. Escribe "continuar" para terminar la compra.
+4. Ve el resumen con las piezas, el envío y el total. Superando $1.000.000 el envío es gratis.
 
-## Decisiones de la Pre-entrega 4
+## Decisiones de la Pre-entrega 5
 
-- Pasé las piezas a dos arrays, `nombresPiezas` y `preciosPiezas`, donde la misma posición corresponde a la misma pieza. Sumé un dije para llegar a 5 piezas.
-- El menú se arma solo con la función `armarMenu`, que recorre el catálogo con `for...of`. Si agrego una pieza a los arrays, aparece en el menú sin tocar nada más.
-- El `switch` se reemplazó por la posición en el array: si el usuario escribe "3", busco la posición 2.
-- El carrito pasó a ser un array: `push` agrega piezas, `pop` saca la última con la nueva opción "deshacer", `indexOf` encuentra su precio para restarlo, e `includes` avisa si ya había una igual.
-- El resumen final lista las piezas del carrito con `for...of`.
+- Armé la clase `Pieza` con nombre, colección, precio, stock y material, y ahora cada pieza del catálogo es una instancia creada con `new`.
+- Quise que cada pieza venga en plata y en oro. Cada versión es una instancia aparte con su propio stock.
+- Saqué los dos arrays de antes y quedó uno solo, `piezas`, con todos los objetos. Ya no necesito `indexOf` para encontrar el precio cuando el usuario deshace.
+- `vender()` resta una unidad del stock cuando la pieza entra al carrito, y `devolver()` la suma de nuevo si el usuario deshace, elimina o cancela.
+- Si no queda stock, aviso y la pieza no se agrega.
+- Por la devolución de la 4, sumé el Anillo Navidad al principio del catálogo con `unshift` y la opción "eliminar", que saca cualquier pieza del carrito con `splice`.
+- Agregué la opción "carrito" para ver lo que llevás antes de terminar, y pasé las instrucciones arriba del menú porque abajo no se llegaban a leer.
+- Al final muestro por consola cómo quedó el stock de cada una, para chequear que los métodos funcionan.
 
 ## Tecnologías
 
@@ -41,5 +45,6 @@ Creación del repositorio: 29/10/2026.
 | Pre-entrega 2 | Lógica de programación y control de flujo: simulador de compra de Obelisca | 16/11/2026 |
 | Pre-entrega 3 | Funciones e integración de lógica: simulador organizado en funciones       | 16/11/2026 |
 | Pre-entrega 4 | Uso e interacción con Arrays: catálogo y carrito como arrays               | 17/11/2026 |
+| Pre-entrega 5 | Instanciando objetos: piezas como instancias de la clase Pieza             | 07/12/2026 |
 
 Autora: Agostina Tolotti.
