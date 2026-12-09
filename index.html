@@ -3,56 +3,225 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Obelisca | Joyería contemporánea</title>
+    <meta
+      name="description"
+      content="Obelisca, joyería contemporánea porteña. Piezas en plata y oro inspiradas en Buenos Aires: conocé la colección permanente y nuestras sucursales."
+    />
+    <meta
+      name="keywords"
+      content="Obelisca, joyería contemporánea, joyas de autor, joyería porteña, plata, oro, anillos, collares, pulseras, aros, dijes, escarapelas, Buenos Aires, Puerto Madero, Recoleta"
+    />
+    <title>Obelisca | Inicio</title>
     <link rel="stylesheet" href="./styles/style.css" />
     <script defer src="./js/main.js"></script>
   </head>
+
   <body>
     <header>
-      <h1>Obelisca</h1>
-      <p>Joyería contemporánea</p>
+      <nav class="header-nav">
+        <a href="#inicio" class="header-link">Inicio</a>
+        <a href="#inicio" class="header-logo">
+          <img src="./assets/img/logo-obelisca-trazo.png" alt="Obelisca" />
+        </a>
+        <a href="#catalogo" class="header-link">Catálogo</a>
+      </nav>
+
+      <div class="header-botones">
+        <button type="button" class="header-boton">
+          <span class="icono icono-favorito"></span>
+          <span class="header-contador">0</span>
+        </button>
+        <button type="button" class="header-boton">
+          <span class="icono icono-carrito"></span>
+          <span class="header-contador">0</span>
+        </button>
+      </div>
     </header>
 
     <main>
-      <h2>Colección permanente: Esencia Porteña</h2>
-      <p>
-        Piezas inspiradas en la belleza atemporal de Buenos Aires. Joyas que
-        cuentan historias.
-      </p>
-      <p>Esta Navidad, el Anillo Navidad tiene 10% de descuento.</p>
+      <section id="inicio" class="hero">
+        <div class="contenedor hero-contenido">
+          <p class="subtitulo">Joyería contemporánea</p>
+          <h1><span class="titulo">Joyas con raíz porteña</span></h1>
+          <p class="hero-texto">
+            En los años 50, Luigi Conti era herrero en los depósitos de Puerto
+            Madero. Con el material que sobraba le hacía anillos y pulseras a su
+            hija, Marguerite. Hoy ella, junto a sus hijos y nietos, sigue esa
+            historia en cada pieza.
+          </p>
+          <div class="hero-botones">
+            <a href="#catalogo" class="boton">Ver catálogo</a>
+            <a href="#sucursales" class="hero-link">Visitanos ›</a>
+          </div>
+        </div>
+      </section>
 
-      <h3>Cómo comprar</h3>
-      <ol>
-        <li>
-          Elegí una pieza del menú: pulsera, anillo, collar, aros o dije.
-          Después elegís si la querés en plata u oro.
-        </li>
-        <li>
-          Si buscás algo puntual, escribí "buscar" y el nombre de la pieza.
-        </li>
-        <li>
-          Para ver qué piezas entran en tu presupuesto, escribí "presupuesto" y
-          el monto máximo.
-        </li>
-        <li>
-          Para ver nuestras 3 piezas de mayor precio, escribí "exclusivas".
-        </li>
-        <li>
-          Si te arrepentís de la última pieza que agregaste, escribí "deshacer".
-        </li>
-        <li>
-          Para sacar una pieza específica del carrito, escribí "eliminar" y
-          elegí cuál.
-        </li>
-        <li>Para ver lo que llevás hasta ahora, escribí "carrito".</li>
-        <li>
-          Repetí para sumar más piezas, o escribí "continuar" para terminar.
-        </li>
-        <li>
-          Al finalizar vas a ver el detalle y el total de tu compra. ¡Superando
-          $1.000.000 el envío es gratis!
-        </li>
-      </ol>
+      <section class="navidad">
+        <div class="navidad-texto">
+          <p class="subtitulo">Edición Navidad · 10% OFF</p>
+          <h2>Anillo Navidad</h2>
+          <p>
+            En oro, con 10% de descuento hasta agotar stock. Hay una sola
+            unidad.
+          </p>
+          <div class="navidad-precio">
+            <a href="#catalogo" class="boton">Comprar · $225.000</a>
+            <s>$250.000</s>
+          </div>
+        </div>
+        <img
+          src="./assets/img/productos/anillo-navidad.jpg"
+          alt="Anillo Navidad dorado con piedra roja sobre una baldosa"
+          class="navidad-imagen"
+        />
+      </section>
+
+      <section class="colecciones">
+        <div class="contenedor">
+          <p class="subtitulo">Colección permanente · Esencia porteña</p>
+          <h2>Buenos Aires en cada pieza</h2>
+          <div class="colecciones-grilla">
+            <article class="coleccion">
+              <h3>Pulseras</h3>
+              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <img
+                src="./assets/img/colecciones/permanente-pulseras.jpg"
+                alt="10 Pulseras doradas elegantes con variedades muy distintas. Acomodadas encima de tres piedras."
+              />
+            </article>
+            <article class="coleccion">
+              <h3>Anillos</h3>
+              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <img
+                src="./assets/img/colecciones/permanente-anillos.jpg"
+                alt="10 Anillos dorados muy trabajados, con piedras y detalles. Algunos incluso tienen incrustaciones."
+              />
+            </article>
+            <article class="coleccion">
+              <h3>Collares</h3>
+              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <img
+                src="./assets/img/colecciones/permanente-collares-2.jpg"
+                alt="5 Collares finos y delicados con dijes dorados."
+              />
+            </article>
+            <article class="coleccion">
+              <h3>Escarapelas</h3>
+              <p>5 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <img
+                src="./assets/img/colecciones/permanente-escarapelas.jpg"
+                alt="5 Escarapelas doradas. Tres de ellas tienen tonos celestes y blanco y las dos restante simplemente son doradas sin incrustaciones."
+              />
+            </article>
+            <article class="coleccion">
+              <h3>Dijes</h3>
+              <p>5 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <img
+                src="./assets/img/colecciones/permanente-dijes.jpg"
+                alt="5 Dijes dorados con motivos porteños como el obelisco, un acordeón, bailarines de tango, una flor de lis y un ferrocarril."
+              />
+            </article>
+            <article class="coleccion">
+              <h3>Aros</h3>
+              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <img
+                src="./assets/img/colecciones/permanente-aros.jpg"
+                alt="10 Aros dorados con muchísimo detalle. Seis de ellos son tipo argolla/hoops, otros tres son botón/studs y unos de ellos son ear cuff."
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalogo" class="catalogo">
+        <div class="contenedor">
+          <p class="subtitulo">Colección permanente</p>
+          <h2>Piezas</h2>
+
+          <h3>Cómo comprar</h3>
+          <ol>
+            <li>
+              Elegí una pieza del menú: pulsera, anillo, collar, aros o dije.
+              Después elegís si la querés en plata u oro.
+            </li>
+            <li>
+              Si buscás algo puntual, escribí "buscar" y el nombre de la pieza.
+            </li>
+            <li>
+              Para ver qué piezas entran en tu presupuesto, escribí
+              "presupuesto" y el monto máximo.
+            </li>
+            <li>
+              Para ver nuestras 3 piezas de mayor precio, escribí "exclusivas".
+            </li>
+            <li>
+              Si te arrepentís de la última pieza que agregaste, escribí
+              "deshacer".
+            </li>
+            <li>
+              Para sacar una pieza específica del carrito, escribí "eliminar" y
+              elegí cuál.
+            </li>
+            <li>Para ver lo que llevás hasta ahora, escribí "carrito".</li>
+            <li>
+              Repetí para sumar más piezas, o escribí "continuar" para terminar.
+            </li>
+            <li>
+              Al finalizar vas a ver el detalle y el total de tu compra.
+              ¡Superando $1.000.000 el envío es gratis!
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="sucursales" class="sucursales">
+        <div class="contenedor sucursales-encabezado">
+          <div>
+            <p class="subtitulo">Sucursales</p>
+            <h2>Visitanos</h2>
+          </div>
+          <p>Dos locales en Buenos Aires para conocer y probarte cada pieza.</p>
+        </div>
+        <div class="sucursales-fotos">
+          <article class="sucursal">
+            <img
+              src="./assets/img/sucursales/puerto-madero.jpg"
+              alt="Frente de la sucursal de Obelisca en Puerto Madero"
+            />
+            <div class="sucursal-etiqueta">
+              <h3>Puerto Madero</h3>
+              <p>Alicia Moreau de Justo 1120</p>
+              <p>Lunes a sábados de 10 a 20 h · (011) 4311-2850</p>
+            </div>
+          </article>
+          <article class="sucursal">
+            <img
+              src="./assets/img/sucursales/recoleta.jpg"
+              alt="Local de Obelisca en un shopping de Recoleta"
+            />
+            <span class="sucursal-nueva">Nueva sucursal</span>
+            <div class="sucursal-etiqueta">
+              <h3>Recoleta</h3>
+              <p>Av. Alvear 1840, local 12</p>
+              <p>Todos los días de 10 a 21 h · (011) 4806-3175</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto" class="contacto">
+        <div class="contenedor contacto-contenido">
+          <div>
+            <h2>Hablemos</h2>
+            <p>Consultas por piezas, talles, regalos o envíos</p>
+          </div>
+          <ul class="contacto-lista">
+            <li><span class="icono icono-mail"></span>hola@obelisca.com.ar</li>
+            <li><span class="icono icono-llamada"></span>(011) 5263-0400</li>
+            <li><span class="icono icono-web"></span>obelisca.com.ar</li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer>
