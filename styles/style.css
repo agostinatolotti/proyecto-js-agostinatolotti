@@ -1,0 +1,187 @@
+/* indice: RESTABLECIMIENTO DE ESTILOS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-synthesis: none;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote,
+address,
+pre {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+*::selection {
+  background-color: var(--rifa);
+}
+
+/* indice: RUTA A LAS TIPOGRAFÍAS */
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("../assets/fonts/PlayfairDisplay-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Worldstar";
+  src: url("../assets/fonts/Worldstar.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Andrea Bellarosa";
+  src: url("../assets/fonts/Andrea Bellarosa.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial ExtraLight.otf");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial ExtraLight Italic.otf");
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Light.otf");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Light Italic.otf");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Regular.otf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Italic.otf");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Medium.otf");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Medium Italic.otf");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial DemiBold.otf");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial DemiBold Italic.otf");
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Bold.otf");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TT Chocolates";
+  src: url("../assets/fonts/tt-chocolates/TT Chocolates Trial Bold italic.otf");
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* indice: VARIABLES DE CSS */
+
+:root {
+  /* indice: VARIABLES DE CSS - PALETA DE COLORES */
+
+  --rifa: #c2d9c6; /* 01 verde pálido */
+  --barco: #c3b786; /* 02 papel kraft */
+  --puerto: #90a4b4; /* 03 celeste suave */
+  --herraje: #2e5051; /* 04 verde cobalto oscuro */
+  --plata: #404c6d; /* 05 azul elegante*/
+  --trabajo: #c4544e; /* 06 colorado, el acento */
+  --arena: #e4dccd; /* 07 crema claro */
+  --blanco: #fbf8f2; /* blanco cálido, para detalles */
+
+  /* indice: VARIABLES DE CSS - TIPOGRAFÍAS */
+
+  --tipografia-logo: "Playfair Display", serif;
+  --tipografia-titulos:
+    "Worldstar", "Playfair Display", serif; /* sin tildes ni ñ: solo para títulos que no los tengan */
+  --tipografia-texto: "TT Chocolates", sans-serif;
+  --tipografia-detalles:
+    "Andrea Bellarosa", cursive; /* sin tildes ni ñ: solo firmas y detalles */
+}
+
+/* indice: ESTILOS GENERALES */
+
+/* indice: CLASES REUTILIZABLES */
+
+/* indice: HEADER */
+
+/* indice: MAIN */
+
+/* indice: MAIN - INICIO */
+
+/* indice: MAIN - CATÁLOGO */
+
+/* indice: MEDIA QUERYS (mobile first) */
+
+/* indice: MEDIA QUERYS - CELULAR */
+
+/* indice: MEDIA QUERYS - TABLET */
+
+/* indice: MEDIA QUERYS - DESKTOP */

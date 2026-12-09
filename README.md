@@ -17,20 +17,17 @@ Está publicado en GitHub Pages. También se puede abrir el archivo "index.html"
 3. Para revisar lo que lleva puede escribir "carrito", "deshacer" para sacar la última pieza o "eliminar" para elegir cuál sacar.
 4. Escribe "continuar" para terminar la compra y ve el resumen con las piezas, el envío y el total. Superando $1.000.000 el envío es gratis.
 
-## Decisiones de la Pre-entrega 6
+## Decisiones de la Pre-entrega 7 (en proceso)
 
-- Ahora la compra va en dos pasos: primero elegís el modelo y después el material. Si queda un solo material disponible, se elige solo.
-- `filter` se queda con las versiones del modelo que tienen stock, y `find` trae la pieza exacta según el material que escribe el usuario. También uso `find` para mostrar el precio de cada modelo en el menú.
-- Con `map` armo la lista de materiales disponibles y el texto de los resultados de las búsquedas.
-- El subtotal lo calcula `reduce`, así que saqué la variable `total` que antes sumaba y restaba a mano.
-- Sumé tres opciones nuevas: "buscar" por nombre, "presupuesto" para ver las piezas hasta un monto y "exclusivas", que ordena con `sort` y muestra las 3 de mayor precio.
-- Si no queda stock de ninguna pieza, `some` lo detecta y cierra la compra.
-- Por la devolución de la 5, `vender()` controla que el stock nunca quede en negativo, y sumé el método `aplicarDescuento(porcentaje)`, que uso para el 10% de la promo de Navidad del Anillo Navidad. El descuento se avisa en el menú y en la página.
-- Al final, `forEach` muestra el stock de cada pieza y `reduce` calcula cuánto vale lo que quedó.
+- Todavía me faltan las próximas tres clases, donde vemos DOM y eventos, así que aprovecho ese tiempo para ir adelantando el CSS, que no depende de eso.
+- Ordené los archivos como pide la consigna 7: `index.html` en la raíz y `style.css` y `main.js` cada uno en su carpeta.
+- Ya cargué en `assets/` todo lo que va a usar la página: las tipografías, los íconos y las imágenes de la marca.
+- Sumé una hoja de estilos con los colores y las tipografías de Obelisca, así la página no queda en blanco y negro, como pide la consigna.
 
 ## Tecnologías
 
 - HTML5
+- CSS
 - JavaScript
 
 ## Cronología
@@ -47,5 +44,6 @@ Creación del repositorio: 29/10/2026.
 | Pre-entrega 4 | Uso e interacción con Arrays: catálogo y carrito como arrays               | 17/11/2026 |
 | Pre-entrega 5 | Instanciando objetos: piezas como instancias de la clase Pieza             | 07/12/2026 |
 | Pre-entrega 6 | Funciones de orden superior: búsquedas y filtros sobre el catálogo         | 09/12/2026 |
+| Pre-entrega 7 | DOM y Eventos: Interactividad en la Web                                    |            |
 
 Autora: Agostina Tolotti.
