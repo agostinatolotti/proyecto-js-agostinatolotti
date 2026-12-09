@@ -211,6 +211,39 @@ button {
 
 /* indice: CLASES REUTILIZABLES */
 
+.contenedor {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.subtitulo {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.titulo {
+  display: inline-block;
+  font-family: var(--tipografia-logo);
+  font-weight: 400;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  transform: scaleY(1.35);
+}
+
+.boton {
+  display: inline-block;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--herraje);
+  color: var(--arena);
+  font-size: 16px;
+  font-weight: 600;
+}
+
 /* indice: HEADER */
 
 /* indice: MAIN */
