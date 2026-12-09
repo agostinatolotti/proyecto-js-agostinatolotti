@@ -12,21 +12,21 @@ Está publicado en GitHub Pages. También se puede abrir el archivo "index.html"
 
 ## Cómo funciona
 
-1. El usuario elige piezas, en plata u oro, escribiendo su número en el menú y apretando "Aceptar". Puede agregar la misma pieza varias veces mientras haya stock.
-2. Escribe "carrito" para ver lo que lleva, "deshacer" para sacar la última pieza o "eliminar" para elegir cuál sacar.
-3. Escribe "continuar" para terminar la compra.
-4. Ve el resumen con las piezas, el envío y el total. Superando $1.000.000 el envío es gratis.
+1. El usuario elige una pieza escribiendo su número en el menú y después el material, plata u oro. Puede agregar la misma pieza varias veces mientras haya stock.
+2. Para encontrar piezas puede escribir "buscar" (por nombre), "presupuesto" (hasta un monto) o "exclusivas" (las 3 de mayor precio).
+3. Para revisar lo que lleva puede escribir "carrito", "deshacer" para sacar la última pieza o "eliminar" para elegir cuál sacar.
+4. Escribe "continuar" para terminar la compra y ve el resumen con las piezas, el envío y el total. Superando $1.000.000 el envío es gratis.
 
-## Decisiones de la Pre-entrega 5
+## Decisiones de la Pre-entrega 6
 
-- Armé la clase `Pieza` con nombre, colección, precio, stock y material, y ahora cada pieza del catálogo es una instancia creada con `new`.
-- Quise que cada pieza venga en plata y en oro. Cada versión es una instancia aparte con su propio stock.
-- Saqué los dos arrays de antes y quedó uno solo, `piezas`, con todos los objetos. Ya no necesito `indexOf` para encontrar el precio cuando el usuario deshace.
-- `vender()` resta una unidad del stock cuando la pieza entra al carrito, y `devolver()` la suma de nuevo si el usuario deshace, elimina o cancela.
-- Si no queda stock, aviso y la pieza no se agrega.
-- Por la devolución de la 4, sumé el Anillo Navidad al principio del catálogo con `unshift` y la opción "eliminar", que saca cualquier pieza del carrito con `splice`.
-- Agregué la opción "carrito" para ver lo que llevás antes de terminar, y pasé las instrucciones arriba del menú porque abajo no se llegaban a leer.
-- Al final muestro por consola cómo quedó el stock de cada una, para chequear que los métodos funcionan.
+- Ahora la compra va en dos pasos: primero elegís el modelo y después el material. Si queda un solo material disponible, se elige solo.
+- `filter` se queda con las versiones del modelo que tienen stock, y `find` trae la pieza exacta según el material que escribe el usuario. También uso `find` para mostrar el precio de cada modelo en el menú.
+- Con `map` armo la lista de materiales disponibles y el texto de los resultados de las búsquedas.
+- El subtotal lo calcula `reduce`, así que saqué la variable `total` que antes sumaba y restaba a mano.
+- Sumé tres opciones nuevas: "buscar" por nombre, "presupuesto" para ver las piezas hasta un monto y "exclusivas", que ordena con `sort` y muestra las 3 de mayor precio.
+- Si no queda stock de ninguna pieza, `some` lo detecta y cierra la compra.
+- Por la devolución de la 5, `vender()` controla que el stock nunca quede en negativo.
+- Al final, `forEach` muestra el stock de cada pieza y `reduce` calcula cuánto vale lo que quedó.
 
 ## Tecnologías
 
@@ -46,5 +46,6 @@ Creación del repositorio: 29/10/2026.
 | Pre-entrega 3 | Funciones e integración de lógica: simulador organizado en funciones       | 16/11/2026 |
 | Pre-entrega 4 | Uso e interacción con Arrays: catálogo y carrito como arrays               | 17/11/2026 |
 | Pre-entrega 5 | Instanciando objetos: piezas como instancias de la clase Pieza             | 07/12/2026 |
+| Pre-entrega 6 | Funciones de orden superior: búsquedas y filtros sobre el catálogo         | 09/12/2026 |
 
 Autora: Agostina Tolotti.
