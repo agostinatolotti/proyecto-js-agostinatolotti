@@ -168,6 +168,47 @@ a {
 
 /* indice: ESTILOS GENERALES */
 
+body {
+  background-color: var(--arena);
+  color: var(--herraje);
+  font-family: var(--tipografia-texto);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--tipografia-titulos);
+  font-weight: 400;
+  line-height: 1;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--herraje);
+  outline-offset: 3px;
+}
+
 /* indice: CLASES REUTILIZABLES */
 
 /* indice: HEADER */
