@@ -25,7 +25,7 @@ Está publicado en GitHub Pages. También se puede abrir el archivo "index.html"
 - El subtotal lo calcula `reduce`, así que saqué la variable `total` que antes sumaba y restaba a mano.
 - Sumé tres opciones nuevas: "buscar" por nombre, "presupuesto" para ver las piezas hasta un monto y "exclusivas", que ordena con `sort` y muestra las 3 de mayor precio.
 - Si no queda stock de ninguna pieza, `some` lo detecta y cierra la compra.
-- Por la devolución de la 5, `vender()` controla que el stock nunca quede en negativo.
+- Por la devolución de la 5, `vender()` controla que el stock nunca quede en negativo, y sumé el método `aplicarDescuento(porcentaje)`, que uso para el 10% de la promo de Navidad del Anillo Navidad. El descuento se avisa en el menú y en la página.
 - Al final, `forEach` muestra el stock de cada pieza y `reduce` calcula cuánto vale lo que quedó.
 
 ## Tecnologías

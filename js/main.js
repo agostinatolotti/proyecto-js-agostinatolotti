@@ -7,6 +7,7 @@ class Pieza {
     this.precio = precio;
     this.stock = stock;
     this.material = material;
+    this.descuento = 0;
   }
 
   // Acá vender resta una unidad del stock cuando la pieza entra al carrito solo si queda stock, para que nunca quede en negativo.
@@ -19,6 +20,14 @@ class Pieza {
   // Acá devolver suma una unidad al stock si el usuario deshace, elimina o cancela.
   devolver() {
     this.stock = this.stock + 1;
+  }
+
+  // Acá aplicarDescuento baja el precio según el porcentaje que recibe, solo si es un valor entre 0 y 100, y guarda el porcentaje para mostrarlo en el menú.
+  aplicarDescuento(porcentaje) {
+    if (porcentaje > 0 && porcentaje <= 100) {
+      this.precio = this.precio - (this.precio * porcentaje) / 100;
+      this.descuento = porcentaje;
+    }
   }
 }
 
@@ -118,6 +127,10 @@ const anilloNavidad = new Pieza(
   1,
   "Oro",
 );
+
+// Acá le aplico un 10% de descuento por la promo de Navidad.
+anilloNavidad.aplicarDescuento(10);
+
 piezas.unshift(anilloNavidad);
 
 // Modelos
@@ -224,8 +237,15 @@ function armarMenu(modelos) {
 
   for (const modelo of modelos) {
     // Acá find trae la primera pieza de ese modelo para mostrar su precio.
-    const precio = piezas.find((pieza) => pieza.nombre === modelo).precio;
-    menu = menu + `${numero}. ${modelo} - $${precio}\n`;
+    const piezaDelModelo = piezas.find((pieza) => pieza.nombre === modelo);
+    menu = menu + `${numero}. ${modelo} - $${piezaDelModelo.precio}`;
+
+    // Acá, si la pieza tiene descuento, lo aviso al lado del precio.
+    if (piezaDelModelo.descuento > 0) {
+      menu = menu + ` (${piezaDelModelo.descuento}% OFF por Navidad)`;
+    }
+
+    menu = menu + "\n";
     numero = numero + 1;
   }
 
