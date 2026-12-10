@@ -17,28 +17,63 @@
   </head>
 
   <body>
-    <header>
-      <nav class="header-nav">
-        <a href="#inicio" class="header-link">Inicio</a>
-        <a href="#inicio" class="header-logo">
-          <img src="./assets/img/logo-obelisca-trazo.png" alt="Obelisca" />
-        </a>
-        <a href="#catalogo" class="header-link">Catálogo</a>
-      </nav>
+    <p class="anuncio">Envío gratis en compras desde $1.000.000</p>
 
-      <div class="header-botones">
-        <button type="button" class="header-boton">
-          <span class="icono icono-favorito"></span>
-          <span class="header-contador">0</span>
-        </button>
-        <button type="button" class="header-boton">
-          <span class="icono icono-carrito"></span>
-          <span class="header-contador">0</span>
-        </button>
+    <header>
+      <div class="contenedor header-contenido">
+        <nav class="header-nav">
+          <a href="#inicio" class="header-link">Inicio</a>
+          <a href="#inicio" class="header-logo">
+            <img src="./assets/img/logo-obelisca-trazo.png" alt="Obelisca" />
+          </a>
+          <a href="#catalogo" class="header-link">Catálogo</a>
+        </nav>
+
+        <div class="header-botones">
+          <button type="button" class="header-boton">
+            <span class="icono icono-favorito"></span>
+            <span class="header-contador">0</span>
+          </button>
+          <button type="button" class="header-boton">
+            <span class="icono icono-carrito"></span>
+            <span class="header-contador">0</span>
+          </button>
+        </div>
       </div>
     </header>
 
     <main>
+      <section id="catalogo" class="catalogo">
+        <div class="contenedor">
+          <h3>Cómo comprar</h3>
+          <ol>
+            <li>Escribí la pieza que desees y clickeá "aceptar".</li>
+            <li>Elegí el material de tu preferencia.</li>
+            <li>Repetí otra vez para sumar más piezas.</li>
+            <li>Cuando termines, escribí "CONTINUAR".</li>
+          </ol>
+
+          <p class="catalogo-cartel">
+            ¡Listo! Vas a ver el detalle y el total de tu compra. Compartí la
+            orden con nosotros para continuar con el proceso de pago.
+          </p>
+
+          <h3>Opciones</h3>
+          <ul>
+            <li>"DESHACER": para sacar la última pieza que agregaste.</li>
+            <li>
+              "ELIMINAR" + el número de la pieza: para borrarla de tu carrito.
+            </li>
+            <li>"CARRITO": para ver lo que llevás hasta ahora.</li>
+            <li>"BUSCAR" y el nombre de una pieza para encontrarla.</li>
+            <li>
+              "PRESUPUESTO" + un monto: para ver las piezas que no lo superan.
+            </li>
+            <li>"EXCLUSIVAS": para ver las 3 piezas de mayor precio.</li>
+          </ul>
+        </div>
+      </section>
+
       <section id="inicio" class="hero">
         <div class="contenedor hero-contenido">
           <p class="subtitulo">Joyería contemporánea</p>
@@ -50,7 +85,7 @@
             historia en cada pieza.
           </p>
           <div class="hero-botones">
-            <a href="#catalogo" class="boton">Ver catálogo</a>
+            <a href="#catalogo" class="boton boton-claro">Ver catálogo</a>
             <a href="#sucursales" class="hero-link">Visitanos ›</a>
           </div>
         </div>
@@ -60,13 +95,9 @@
         <div class="navidad-texto">
           <p class="subtitulo">Edición Navidad · 10% OFF</p>
           <h2>Anillo Navidad</h2>
-          <p>
-            En oro, con 10% de descuento hasta agotar stock. Hay una sola
-            unidad.
-          </p>
+          <p>Descuento hasta agotar stock. Unidades limitadas.</p>
           <div class="navidad-precio">
-            <a href="#catalogo" class="boton">Comprar · $225.000</a>
-            <s>$250.000</s>
+            <a href="#catalogo" class="boton boton-claro">Comprar · $225.000</a>
           </div>
         </div>
         <img
@@ -82,95 +113,84 @@
           <h2>Buenos Aires en cada pieza</h2>
           <div class="colecciones-grilla">
             <article class="coleccion">
-              <h3>Pulseras</h3>
-              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <div class="coleccion-encabezado">
+                <h3>Pulseras</h3>
+                <div class="coleccion-datos">
+                  <p>10 piezas</p>
+                  <p>En oro y plata</p>
+                </div>
+              </div>
               <img
                 src="./assets/img/colecciones/permanente-pulseras.jpg"
                 alt="10 Pulseras doradas elegantes con variedades muy distintas. Acomodadas encima de tres piedras."
               />
             </article>
             <article class="coleccion">
-              <h3>Anillos</h3>
-              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <div class="coleccion-encabezado">
+                <h3>Anillos</h3>
+                <div class="coleccion-datos">
+                  <p>10 piezas</p>
+                  <p>En oro y plata</p>
+                </div>
+              </div>
               <img
                 src="./assets/img/colecciones/permanente-anillos.jpg"
                 alt="10 Anillos dorados muy trabajados, con piedras y detalles. Algunos incluso tienen incrustaciones."
               />
             </article>
             <article class="coleccion">
-              <h3>Collares</h3>
-              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <div class="coleccion-encabezado">
+                <h3>Collares</h3>
+                <div class="coleccion-datos">
+                  <p>10 piezas</p>
+                  <p>En oro y plata</p>
+                </div>
+              </div>
               <img
                 src="./assets/img/colecciones/permanente-collares-2.jpg"
                 alt="5 Collares finos y delicados con dijes dorados."
               />
             </article>
             <article class="coleccion">
-              <h3>Escarapelas</h3>
-              <p>5 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <div class="coleccion-encabezado">
+                <h3>Escarapelas</h3>
+                <div class="coleccion-datos">
+                  <p>5 piezas</p>
+                  <p>En oro y plata</p>
+                </div>
+              </div>
               <img
                 src="./assets/img/colecciones/permanente-escarapelas.jpg"
                 alt="5 Escarapelas doradas. Tres de ellas tienen tonos celestes y blanco y las dos restante simplemente son doradas sin incrustaciones."
               />
             </article>
             <article class="coleccion">
-              <h3>Dijes</h3>
-              <p>5 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <div class="coleccion-encabezado">
+                <h3>Dijes</h3>
+                <div class="coleccion-datos">
+                  <p>5 piezas</p>
+                  <p>En oro y plata</p>
+                </div>
+              </div>
               <img
                 src="./assets/img/colecciones/permanente-dijes.jpg"
                 alt="5 Dijes dorados con motivos porteños como el obelisco, un acordeón, bailarines de tango, una flor de lis y un ferrocarril."
               />
             </article>
             <article class="coleccion">
-              <h3>Aros</h3>
-              <p>10 piezas · <a href="#catalogo">Ver en el catálogo ›</a></p>
+              <div class="coleccion-encabezado">
+                <h3>Aros</h3>
+                <div class="coleccion-datos">
+                  <p>10 piezas</p>
+                  <p>En oro y plata</p>
+                </div>
+              </div>
               <img
                 src="./assets/img/colecciones/permanente-aros.jpg"
                 alt="10 Aros dorados con muchísimo detalle. Seis de ellos son tipo argolla/hoops, otros tres son botón/studs y unos de ellos son ear cuff."
               />
             </article>
           </div>
-        </div>
-      </section>
-
-      <section id="catalogo" class="catalogo">
-        <div class="contenedor">
-          <p class="subtitulo">Colección permanente</p>
-          <h2>Piezas</h2>
-
-          <h3>Cómo comprar</h3>
-          <ol>
-            <li>
-              Elegí una pieza del menú: pulsera, anillo, collar, aros o dije.
-              Después elegís si la querés en plata u oro.
-            </li>
-            <li>
-              Si buscás algo puntual, escribí "buscar" y el nombre de la pieza.
-            </li>
-            <li>
-              Para ver qué piezas entran en tu presupuesto, escribí
-              "presupuesto" y el monto máximo.
-            </li>
-            <li>
-              Para ver nuestras 3 piezas de mayor precio, escribí "exclusivas".
-            </li>
-            <li>
-              Si te arrepentís de la última pieza que agregaste, escribí
-              "deshacer".
-            </li>
-            <li>
-              Para sacar una pieza específica del carrito, escribí "eliminar" y
-              elegí cuál.
-            </li>
-            <li>Para ver lo que llevás hasta ahora, escribí "carrito".</li>
-            <li>
-              Repetí para sumar más piezas, o escribí "continuar" para terminar.
-            </li>
-            <li>
-              Al finalizar vas a ver el detalle y el total de tu compra.
-              ¡Superando $1.000.000 el envío es gratis!
-            </li>
-          </ol>
         </div>
       </section>
 
@@ -225,7 +245,21 @@
     </main>
 
     <footer>
-      <p>
+      <div class="contenedor footer-contenido">
+        <img
+          src="./assets/img/logo-obelisca.png"
+          alt="Obelisca"
+          class="footer-logo"
+        />
+        <ul class="footer-redes">
+          <li><a href="#"><span class="icono icono-facebook"></span></a></li>
+          <li><a href="#"><span class="icono icono-instagram"></span></a></li>
+          <li><a href="#"><span class="icono icono-pinterest"></span></a></li>
+          <li><a href="#"><span class="icono icono-tiktok"></span></a></li>
+          <li><a href="#"><span class="icono icono-youtube"></span></a></li>
+        </ul>
+      </div>
+      <p class="footer-texto">
         Obelisca es una marca ficticia creada por mí, Agostina Tolotti, en la
         Diplomatura en Diseño UX/UI de Coderhouse el 15/05/2026. Esta web
         muestra un simulador de compra desarrollado para la materia JavaScript
